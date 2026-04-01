@@ -1,4 +1,4 @@
-cryptography==38.0.0
+cryptography==46.0.6
 pyOpenSSL
 aiortc
 numpy
